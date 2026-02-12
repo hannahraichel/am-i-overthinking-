@@ -1,0 +1,21 @@
+body {
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+
+.title {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #9ca3af;
+    margin-bottom: 2rem;
+}
+
+textarea {
+    background-color: #111827 !important;
+    color: white !important;
+    border-radius: 12px !important;
+}
